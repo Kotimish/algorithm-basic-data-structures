@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BasicDataStructures", "BasicDataStructures\BasicDataStructures.csproj", "{4BC02D1D-D966-4A23-89D3-478820EACC82}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4BC02D1D-D966-4A23-89D3-478820EACC82}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4BC02D1D-D966-4A23-89D3-478820EACC82}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4BC02D1D-D966-4A23-89D3-478820EACC82}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4BC02D1D-D966-4A23-89D3-478820EACC82}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9119A0DD-7ADB-4950-834B-8CE2BE4EB072}
+	EndGlobalSection
+EndGlobal
